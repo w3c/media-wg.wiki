@@ -1,4 +1,4 @@
-Welcome to the media-wg wiki!
+Welcome to the Media WG wiki!
 
 ## Meetings
 
